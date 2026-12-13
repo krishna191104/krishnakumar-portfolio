@@ -1,24 +1,14 @@
-# Logs
-logs
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-pnpm-debug.log*
-lerna-debug.log*
-
 node_modules
 dist
-dist-ssr
 *.local
-
-# Editor directories and files
+*.log
+.DS_Store
 .vscode/*
 !.vscode/extensions.json
 .idea
-.DS_Store
-*.suo
-*.ntvs*
-*.njsproj
-*.sln
-*.sw?
+# Figma extraction workspace (specs, reference shots)
+.figma/
+
+# Original design exports (optimised copies live in public/images; regenerate with `npm run images`)
+assets-src/
+*.tsbuildinfo
